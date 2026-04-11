@@ -60,12 +60,12 @@ Strategy Backtesting · Risk Management
 <div align="center">
   <img 
     src="https://github-readme-stats.vercel.app/api?username=captainyf&show_icons=true&theme=github_dark&hide_border=true&count_private=true" 
-    height="160" 
-    alt="GitHub Stats"
+    alt="GitHub Stats" 
+    height="160"
   />
   <img 
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=captainyf&layout=compact&theme=github_dark&hide_border=true" 
-    height="160" 
-    alt="Top Languages"
+    alt="Top Languages" 
+    height="160"
   />
 </div>
