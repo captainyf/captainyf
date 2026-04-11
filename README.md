@@ -1,6 +1,6 @@
 # 👋 Hi, I'm [Your Name]
 
-**AI Algorithm Engineer | AI Agent-assisted Independent Full-Stack Developer | Quantitative Stock Trader | OPC Founder**
+**AI Algorithm Engineer | AI Agent-assisted Full-Stack Developer | Quantitative Stock Trader | OPC Founder**
 
 ---
 
