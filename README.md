@@ -26,4 +26,4 @@ Strategy Backtesting · Risk Management
 - OPC operation & full-stack product commercialization
 - Quantitative trading strategy iteration & quantitative trading system optimization
 
----
+
