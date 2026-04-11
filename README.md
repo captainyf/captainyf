@@ -1,5 +1,5 @@
 <div align="center">
-  <!-- 个人主页横幅（可替换成你自己的图片链接） -->
+  <!-- [个人主页横幅（可替换成你自己的图片链接）](https://avatars.githubusercontent.com/u/69975427?v=4&size=64) -->
   <img width="100%" src="https://github.com/captainyf/captainyf/assets/banner.png" />
   <h1>👋 Hi, I'm captainyf</h1>
   <p>
@@ -26,7 +26,6 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
 ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![NCNN](https://img.shields.io/badge/NCNN-4E79A7?style=flat-square&logo=caffe&logoColor=white)
 ![LlamaFactory](https://img.shields.io/badge/LlamaFactory-000000?style=flat-square&logo=meta&logoColor=white)
 ![vLLM](https://img.shields.io/badge/vLLM-000000?style=flat-square&logo=fastapi&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-384955?style=flat-square&logo=c&logoColor=white)
