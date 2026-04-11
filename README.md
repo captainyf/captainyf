@@ -50,7 +50,6 @@
 ---
 
 ### 🎯 Current Focus
-- 🚀 High-performance AI algorithm & edge deployment
 - 🔧 AI Agent system construction & application
 - 🌱 OPC operation & full-stack product commercialization
 - 📊 Quantitative trading strategy iteration & system optimization
