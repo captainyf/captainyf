@@ -1,5 +1,5 @@
 <div align="center">
-  <!-- [个人主页横幅（可替换成你自己的图片链接）](https://avatars.githubusercontent.com/u/69975427?v=4&size=64) -->
+  <img src="https://avatars.githubusercontent.com/u/69975427?v=4&size=64" alt="Avatar" style="border-radius:50%;" />
   <img width="100%" src="https://github.com/captainyf/captainyf/assets/banner.png" />
   <h1>👋 Hi, I'm captainyf</h1>
   <p>
