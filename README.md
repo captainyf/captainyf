@@ -1,6 +1,10 @@
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/69975427?v=4&size=64" alt="Avatar" style="border-radius:50%;" />
-  <img width="100%" src="https://github.com/captainyf/captainyf/assets/banner.png" />
+  <!-- 仅保留单个圆形头像，无任何多余占位元素 -->
+  <img 
+    src="https://avatars.githubusercontent.com/u/69975427?v=4" 
+    alt="captainyf Avatar" 
+    style="border-radius: 50%; width: 80px; height: 80px; object-fit: cover;"
+  />
   <h1>👋 Hi, I'm captainyf</h1>
   <p>
     🤖 AI Algorithm Engineer &nbsp;&bull;&nbsp;
@@ -18,6 +22,8 @@
 - Independent full-stack development & product commercialization as an OPC (One Person Company) practitioner.
 - Engaged in quantitative strategy research, backtesting, data analysis and automated trading system.
 
+---
+
 ### 🛠 Tech Stack
 **🤖 AI & Deep Learning**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -26,6 +32,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
 ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![NCNN](https://img.shields.io/badge/NCNN-4E79A7?style=flat-square&logo=caffe&logoColor=white)
 ![LlamaFactory](https://img.shields.io/badge/LlamaFactory-000000?style=flat-square&logo=meta&logoColor=white)
 ![vLLM](https://img.shields.io/badge/vLLM-000000?style=flat-square&logo=fastapi&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-384955?style=flat-square&logo=c&logoColor=white)
@@ -40,6 +47,8 @@
 **📊 Quantitative Trading**
 Strategy Backtesting · Risk Management
 
+---
+
 ### 🎯 Current Focus
 - 🚀 High-performance AI algorithm & edge deployment
 - 🔧 AI Agent system construction & application
@@ -50,6 +59,14 @@ Strategy Backtesting · Risk Management
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=captainyf&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=captainyf&layout=compact&theme=github_dark&hide_border=true" height="160" />
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=captainyf&show_icons=true&theme=github_dark&hide_border=true&count_private=true" 
+    height="160" 
+    alt="GitHub Stats"
+  />
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=captainyf&layout=compact&theme=github_dark&hide_border=true" 
+    height="160" 
+    alt="Top Languages"
+  />
 </div>
