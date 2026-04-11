@@ -27,5 +27,3 @@ Strategy Backtesting · Risk Management
 - Quantitative trading strategy iteration & quantitative trading system optimization
 
 ---
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=github_dark)
