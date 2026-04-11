@@ -44,7 +44,8 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **📊 Quantitative Trading**
-Strategy Backtesting · Risk Management
+![Strategy Backtesting](https://img.shields.io/badge/Strategy%20Backtesting-2962FF?style=flat-square&logo=tradingview&logoColor=white)
+![Risk Management](https://img.shields.io/badge/Risk%20Management-E53935?style=flat-square&logo=shield&logoColor=white)
 
 ---
 
@@ -54,18 +55,3 @@ Strategy Backtesting · Risk Management
 - 🌱 OPC operation & full-stack product commercialization
 - 📊 Quantitative trading strategy iteration & system optimization
 
----
-
-### 📊 GitHub Stats
-<div align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=captainyf&show_icons=true&theme=github_dark&hide_border=true&count_private=true" 
-    alt="GitHub Stats" 
-    height="160"
-  />
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=captainyf&layout=compact&theme=github_dark&hide_border=true" 
-    alt="Top Languages" 
-    height="160"
-  />
-</div>
