@@ -44,8 +44,8 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **📊 Quantitative Trading**
-![Quantitative Strategy Development](https://img.shields.io/badge/Quantitative%20Strategy%20Development-2962FF?style=flat-square&logo=tradingview&logoColor=white)
-![Backtesting Optimization](https://img.shields.io/badge/Backtesting%20Optimization-1E88E5?style=flat-square&logo=plotly&logoColor=white)
+![Quantitative Strategy Development](https://img.shields.io/badge/Quantitative%20Strategy%20Development-0066CC?style=flat-square&logo=tradingview&logoColor=white)
+![Backtesting Optimization](https://img.shields.io/badge/Backtesting%20Optimization-2E8B57?style=flat-square&logo=plotly&logoColor=white)
 
 ---
 
