@@ -8,17 +8,17 @@
   <h1>👋 Hi, I'm captainyf</h1>
   <p>
     🤖 AI Algorithm Engineer &nbsp;&bull;&nbsp;
-    🧠 OPC Explorer & Full-Stack Developer &nbsp;&bull;&nbsp;
-    📈 Quantitative Stock Trader
+    🧠 OPC Explorer &nbsp;&bull;&nbsp;
+    📈 Quantitative Equity Trader
   </p>
 </div>
 
 ---
 
 ### 💡 About Me
- - AI algorithm engineering & research: computer vision, inference acceleration, agent development.
- - Building a one-person company via AI-assisted full-stack software development.
- - Focused on stock quantitative research, backtesting, data analysis and automated trading systems.
+ - AI Algorithm R&D: Agent Development, Multimodal LLMs, Inference Acceleration
+ - Exploring AI Agent-powered one-person company operations
+ - Focused on quantitative equity research, backtesting, data analysis, and automated trading systems
 
 ---
 
