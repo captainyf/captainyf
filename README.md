@@ -8,9 +8,8 @@
   <h1>👋 Hi, I'm captainyf</h1>
   <p>
     🤖 AI Algorithm Engineer &nbsp;&bull;&nbsp;
-    🧠 Full-Stack Developer &nbsp;&bull;&nbsp;
+    🧠 OPC Explorer & Full-Stack Developer &nbsp;&bull;&nbsp;
     📈 Quantitative Stock Trader &nbsp;&bull;&nbsp;
-    🏢 OPC Explorer
   </p>
 </div>
 
