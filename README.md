@@ -1,8 +1,9 @@
 <div align="center">
   <img 
     src="https://avatars.githubusercontent.com/u/69975427?v=4" 
-    alt="captainyf Avatar" 
-    style="border-radius: 50%; width: 80px; height: 80px; object-fit: cover;"
+    alt="captainyf Avatar"
+    width="88px"
+    style="border-radius: 50%; object-fit: cover; border: 2px solid #e1e4e8;"
   />
   <h1>👋 Hi, I'm captainyf</h1>
   <p>
