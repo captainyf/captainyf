@@ -8,7 +8,7 @@
   <h1>👋 Hi, I'm captainyf</h1>
   <p>
     🤖 AI Algorithm Engineer &nbsp;&bull;&nbsp;
-    🧠 AI Agent-assisted Full-Stack Developer &nbsp;&bull;&nbsp;
+    🧠 Agent-assisted Full-Stack Developer &nbsp;&bull;&nbsp;
     📈 Quantitative Stock Trader &nbsp;&bull;&nbsp;
     🏢 OPC Founder
   </p>
