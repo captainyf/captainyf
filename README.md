@@ -23,7 +23,7 @@
 ---
 
 ### 🛠 Tech Stack
-**🤖 AI & Deep Learning**
+**🤖 AI Agent & Multimodal**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
@@ -33,7 +33,7 @@
 ![vLLM](https://img.shields.io/badge/vLLM-000000?style=flat-square&logo=fastapi&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-384955?style=flat-square&logo=c&logoColor=white)
 
-**🧩 AI Agent & Full-Stack**
+**🧩 Full-Stack**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
