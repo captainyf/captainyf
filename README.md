@@ -9,7 +9,7 @@
   <p>
     🤖 AI Algorithm Engineer &nbsp;&bull;&nbsp;
     🧠 OPC Explorer & Full-Stack Developer &nbsp;&bull;&nbsp;
-    📈 Quantitative Stock Trader &nbsp;&bull;&nbsp;
+    📈 Quantitative Stock Trader
   </p>
 </div>
 
