@@ -29,7 +29,6 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
-![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![LlamaFactory](https://img.shields.io/badge/LlamaFactory-000000?style=flat-square&logo=meta&logoColor=white)
 ![vLLM](https://img.shields.io/badge/vLLM-000000?style=flat-square&logo=fastapi&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-384955?style=flat-square&logo=c&logoColor=white)
