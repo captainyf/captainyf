@@ -23,7 +23,7 @@
 ---
 
 ### 🛠 Tech Stack
-**🤖 AI Agent & Multimodal**
+**🤖 AI Agent Development**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
@@ -33,14 +33,14 @@
 ![vLLM](https://img.shields.io/badge/vLLM-000000?style=flat-square&logo=fastapi&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-384955?style=flat-square&logo=c&logoColor=white)
 
-**🧩 Full-Stack**
+**🧩 Full-Stack Development**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**📊 Quantitative Trading**
+**📊 Quantitative Equity Trading**
 ![Quantitative Strategy Development](https://img.shields.io/badge/Quantitative%20Strategy%20Development-0066CC?style=flat-square&logo=tradingview&logoColor=white)
 ![Backtesting Optimization](https://img.shields.io/badge/Backtesting%20Optimization-2E8B57?style=flat-square&logo=plotly&logoColor=white)
 ![Data Analysis](https://img.shields.io/badge/Data%20Analysis-FF6600?style=flat-square&logo=python&logoColor=white)
