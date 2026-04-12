@@ -17,10 +17,9 @@
 ---
 
 ### 💡 About Me
-- Focus on AI algorithm research & engineering, including computer vision, model optimization and inference acceleration.
-- Exploring AI Agent architecture and autonomous workflow to boost development efficiency.
-- Independent full-stack development & product commercialization as an OPC (One Person Company) practitioner.
-- Engaged in quantitative strategy research, backtesting, data analysis and automated trading system.
+ - AI algorithm engineering & research: computer vision, inference acceleration, agent development.
+ - Building a one-person company via AI-assisted full-stack software development.
+ - Focused on stock quantitative research, backtesting, data analysis and automated trading systems.
 
 ---
 
