@@ -16,7 +16,7 @@
 ---
 
 ### 💡 About Me
- - AI Algorithm R&D: Agent Development, Multimodal LLMs, Inference Acceleration
+ - AI Algorithm: Agent Development, Multimodal LLMs, Inference Acceleration
  - Exploring AI Agent-powered one-person company operations
  - Focused on quantitative equity research, backtesting, data analysis, and automated trading systems
 
