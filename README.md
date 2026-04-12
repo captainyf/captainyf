@@ -44,4 +44,6 @@
 **📊 Quantitative Trading**
 ![Quantitative Strategy Development](https://img.shields.io/badge/Quantitative%20Strategy%20Development-0066CC?style=flat-square&logo=tradingview&logoColor=white)
 ![Backtesting Optimization](https://img.shields.io/badge/Backtesting%20Optimization-2E8B57?style=flat-square&logo=plotly&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Data%20Analysis-FF6600?style=flat-square&logo=python&logoColor=white)
+
 
