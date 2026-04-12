@@ -47,10 +47,3 @@
 ![Quantitative Strategy Development](https://img.shields.io/badge/Quantitative%20Strategy%20Development-0066CC?style=flat-square&logo=tradingview&logoColor=white)
 ![Backtesting Optimization](https://img.shields.io/badge/Backtesting%20Optimization-2E8B57?style=flat-square&logo=plotly&logoColor=white)
 
----
-
-### 🎯 Current Focus
-- 🔧 AI Agent system construction & application
-- 🌱 OPC operation & full-stack product commercialization
-- 📊 Quantitative trading strategy iteration & system optimization
-
