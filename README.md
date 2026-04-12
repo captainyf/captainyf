@@ -1,5 +1,4 @@
 <div align="center">
-  <!-- 仅保留单个圆形头像，无任何多余占位元素 -->
   <img 
     src="https://avatars.githubusercontent.com/u/69975427?v=4" 
     alt="captainyf Avatar" 
